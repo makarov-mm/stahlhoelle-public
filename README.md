@@ -8,6 +8,8 @@ Stahlhölle is a fast-paced first-person shooter with real-time ray tracing. Fig
 
 **[⬇ Download the latest version](https://github.com/makarov-mm/stahlhoelle-public/releases/latest)**
 
+Browse the source code for the [original C++ game](https://github.com/makarov-mm/stahlhoelle) or the [Rattle port](https://github.com/makarov-mm/stahlhoelle-rattle).
+
 ![The turbine and flooded walkway in Intake](screenshots/intake.png)
 
 | Incubation lab | Glacier |
